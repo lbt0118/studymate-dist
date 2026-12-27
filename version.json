@@ -1,0 +1,14 @@
+{
+  "versionCode": 45,
+  "versionName": "4.3.1",
+  "apkUrls": [
+    "https://gh-proxy.com/https://github.com/lbt0118/studymate-dist/releases/download/v4.3.1/studymate-4.3.1.apk",
+    "https://gh-proxy.org/https://github.com/lbt0118/studymate-dist/releases/download/v4.3.1/studymate-4.3.1.apk",
+    "https://ghproxy.net/https://github.com/lbt0118/studymate-dist/releases/download/v4.3.1/studymate-4.3.1.apk",
+    "https://github.com/lbt0118/studymate-dist/releases/download/v4.3.1/studymate-4.3.1.apk"
+  ],
+  "sha256": "a0a79019e2bd8f25d2f287916fc66bc5948f6751e2e2d3ac62ef9dc1bc68e4f5",
+  "size": 73358906,
+  "releaseNotes": "恢复应用内检查更新，支持 GitHub Releases 与国内加速镜像多线程下载及 SHA-256 校验。",
+  "forceUpdate": false
+}

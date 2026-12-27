@@ -1,14 +1,14 @@
 {
-  "versionCode": 48,
-  "versionName": "4.4.0",
+  "versionCode": 49,
+  "versionName": "4.5.0",
   "apkUrls": [
-    "https://gh-proxy.com/https://github.com/lbt0118/studymate-dist/releases/download/v4.4.0/studymate-4.4.0.apk",
-    "https://gh-proxy.org/https://github.com/lbt0118/studymate-dist/releases/download/v4.4.0/studymate-4.4.0.apk",
-    "https://ghproxy.net/https://github.com/lbt0118/studymate-dist/releases/download/v4.4.0/studymate-4.4.0.apk",
-    "https://github.com/lbt0118/studymate-dist/releases/download/v4.4.0/studymate-4.4.0.apk"
+    "https://gh-proxy.com/https://github.com/lbt0118/studymate-dist/releases/download/v4.5.0/studymate-4.5.0.apk",
+    "https://gh-proxy.org/https://github.com/lbt0118/studymate-dist/releases/download/v4.5.0/studymate-4.5.0.apk",
+    "https://ghproxy.net/https://github.com/lbt0118/studymate-dist/releases/download/v4.5.0/studymate-4.5.0.apk",
+    "https://github.com/lbt0118/studymate-dist/releases/download/v4.5.0/studymate-4.5.0.apk"
   ],
-  "sha256": "f3fd828af2ae980a6b34eaaaffaa11e1cf1393fcce8a48b1923d60c15bd1c0b5",
-  "size": 73391674,
-  "releaseNotes": "新增个人知识库 Agent（全自动学情记忆沉淀、在学教材诊断图、定制自适应出题与 A4 扫码摸底卷），优化主界面极简名言展示与四大模块分工。",
+  "sha256": "eba3a07eb5aaf57f421afeb6bd6e4106b484260754a5aed754a1c6fbada6ff72",
+  "size": 73424442,
+  "releaseNotes": "适配手机竖屏/横屏响应式界面，修复摄像头实时旋转与镜像翻转，仅显示真实识别到的摄像头与麦克风并移除设置重复项，升级真全双工低延迟可打断语音通话与启动静默下载离线语音包，学习机锁定改为家长端远程控制。",
   "forceUpdate": false
 }

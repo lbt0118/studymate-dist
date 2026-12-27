@@ -1,14 +1,14 @@
 {
-  "versionCode": 6,
-  "versionName": "2.3.1",
+  "versionCode": 7,
+  "versionName": "2.4.0",
   "apkUrls": [
-    "https://gh-proxy.com/https://github.com/lbt0118/studymate-dist/releases/download/v4.3.1/studymate-parent-2.3.1.apk",
-    "https://gh-proxy.org/https://github.com/lbt0118/studymate-dist/releases/download/v4.3.1/studymate-parent-2.3.1.apk",
-    "https://ghproxy.net/https://github.com/lbt0118/studymate-dist/releases/download/v4.3.1/studymate-parent-2.3.1.apk",
-    "https://github.com/lbt0118/studymate-dist/releases/download/v4.3.1/studymate-parent-2.3.1.apk"
+    "https://gh-proxy.com/https://github.com/lbt0118/studymate-dist/releases/download/v4.4.0/studymate-parent-2.4.0.apk",
+    "https://gh-proxy.org/https://github.com/lbt0118/studymate-dist/releases/download/v4.4.0/studymate-parent-2.4.0.apk",
+    "https://ghproxy.net/https://github.com/lbt0118/studymate-dist/releases/download/v4.4.0/studymate-parent-2.4.0.apk",
+    "https://github.com/lbt0118/studymate-dist/releases/download/v4.4.0/studymate-parent-2.4.0.apk"
   ],
-  "sha256": "9e5ca35b3abf8898106f29ba105683e10cec831f795c9959d48919eec9a4bde0",
+  "sha256": "f48b709882ab885ea47d89bbcc64822cc08e1bc69c82d2f990879c8c03ae67f3",
   "size": 1316070,
-  "releaseNotes": "新增家长端应用内检查更新，支持 GitHub Releases 与国内加速镜像下载及 SHA-256 校验。",
+  "releaseNotes": "总览页新增个人知识库档案卡片，实时查看孩子的 AI 学情沉淀记忆与最近一次定制摸底报告。",
   "forceUpdate": false
 }

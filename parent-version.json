@@ -1,14 +1,14 @@
 {
-  "versionCode": 7,
-  "versionName": "2.4.0",
+  "versionCode": 8,
+  "versionName": "2.5.0",
   "apkUrls": [
-    "https://gh-proxy.com/https://github.com/lbt0118/studymate-dist/releases/download/v4.4.0/studymate-parent-2.4.0.apk",
-    "https://gh-proxy.org/https://github.com/lbt0118/studymate-dist/releases/download/v4.4.0/studymate-parent-2.4.0.apk",
-    "https://ghproxy.net/https://github.com/lbt0118/studymate-dist/releases/download/v4.4.0/studymate-parent-2.4.0.apk",
-    "https://github.com/lbt0118/studymate-dist/releases/download/v4.4.0/studymate-parent-2.4.0.apk"
+    "https://gh-proxy.com/https://github.com/lbt0118/studymate-dist/releases/download/v4.5.0/studymate-parent-2.5.0.apk",
+    "https://gh-proxy.org/https://github.com/lbt0118/studymate-dist/releases/download/v4.5.0/studymate-parent-2.5.0.apk",
+    "https://ghproxy.net/https://github.com/lbt0118/studymate-dist/releases/download/v4.5.0/studymate-parent-2.5.0.apk",
+    "https://github.com/lbt0118/studymate-dist/releases/download/v4.5.0/studymate-parent-2.5.0.apk"
   ],
-  "sha256": "f48b709882ab885ea47d89bbcc64822cc08e1bc69c82d2f990879c8c03ae67f3",
+  "sha256": "dfe551b2ec7f61cfb1fcd9fd11e0ed4cd538b2c9653c14a66eb434527bcdc7f3",
   "size": 1316070,
-  "releaseNotes": "总览页新增个人知识库档案卡片，实时查看孩子的 AI 学情沉淀记忆与最近一次定制摸底报告。",
+  "releaseNotes": "新增学习机远程锁机与解锁开关，家长可随时在家庭页远程控制孩子的学习机专注模式。",
   "forceUpdate": false
 }

@@ -2,13 +2,13 @@
   "versionCode": 8,
   "versionName": "2.5.0",
   "apkUrls": [
-    "https://gh-proxy.com/https://github.com/lbt0118/studymate-dist/releases/download/v4.5.0/studymate-parent-2.5.0.apk",
-    "https://gh-proxy.org/https://github.com/lbt0118/studymate-dist/releases/download/v4.5.0/studymate-parent-2.5.0.apk",
-    "https://ghproxy.net/https://github.com/lbt0118/studymate-dist/releases/download/v4.5.0/studymate-parent-2.5.0.apk",
-    "https://github.com/lbt0118/studymate-dist/releases/download/v4.5.0/studymate-parent-2.5.0.apk"
+    "https://gh-proxy.com/https://github.com/lbt0118/studymate-dist/releases/download/v4.6.0/studymate-parent-2.5.0.apk",
+    "https://gh-proxy.org/https://github.com/lbt0118/studymate-dist/releases/download/v4.6.0/studymate-parent-2.5.0.apk",
+    "https://ghproxy.net/https://github.com/lbt0118/studymate-dist/releases/download/v4.6.0/studymate-parent-2.5.0.apk",
+    "https://github.com/lbt0118/studymate-dist/releases/download/v4.6.0/studymate-parent-2.5.0.apk"
   ],
   "sha256": "dfe551b2ec7f61cfb1fcd9fd11e0ed4cd538b2c9653c14a66eb434527bcdc7f3",
   "size": 1316070,
-  "releaseNotes": "新增学习机远程锁机与解锁开关，家长可随时在家庭页远程控制孩子的学习机专注模式。",
+  "releaseNotes": "家长端保持 v2.5.0：支持远程锁机/解锁控制学习机端（零相机/麦克风权限）。",
   "forceUpdate": false
 }

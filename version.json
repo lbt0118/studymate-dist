@@ -1,14 +1,14 @@
 {
-  "versionCode": 49,
-  "versionName": "4.5.0",
+  "versionCode": 50,
+  "versionName": "4.6.0",
   "apkUrls": [
-    "https://gh-proxy.com/https://github.com/lbt0118/studymate-dist/releases/download/v4.5.0/studymate-4.5.0.apk",
-    "https://gh-proxy.org/https://github.com/lbt0118/studymate-dist/releases/download/v4.5.0/studymate-4.5.0.apk",
-    "https://ghproxy.net/https://github.com/lbt0118/studymate-dist/releases/download/v4.5.0/studymate-4.5.0.apk",
-    "https://github.com/lbt0118/studymate-dist/releases/download/v4.5.0/studymate-4.5.0.apk"
+    "https://gh-proxy.com/https://github.com/lbt0118/studymate-dist/releases/download/v4.6.0/studymate-4.6.0.apk",
+    "https://gh-proxy.org/https://github.com/lbt0118/studymate-dist/releases/download/v4.6.0/studymate-4.6.0.apk",
+    "https://ghproxy.net/https://github.com/lbt0118/studymate-dist/releases/download/v4.6.0/studymate-4.6.0.apk",
+    "https://github.com/lbt0118/studymate-dist/releases/download/v4.6.0/studymate-4.6.0.apk"
   ],
-  "sha256": "eba3a07eb5aaf57f421afeb6bd6e4106b484260754a5aed754a1c6fbada6ff72",
-  "size": 73424442,
-  "releaseNotes": "适配手机竖屏/横屏响应式界面，修复摄像头实时旋转与镜像翻转，仅显示真实识别到的摄像头与麦克风并移除设置重复项，升级真全双工低延迟可打断语音通话与启动静默下载离线语音包，学习机锁定改为家长端远程控制。",
+  "sha256": "64031681a2c4ca296cc620be15adc8a039e0b8d94d198131f7cbdf6232ab0ed6",
+  "size": 94833855,
+  "releaseNotes": "1. 实时语音通话抗回声与抗误触调优：关闭外放 AGC，提升 Silero VAD 与打断门限，新增自适应底噪门、450ms 播完冷却、短噪音幻觉过滤及回声文本去重。\\n2. 通话智能自动看镜头 + 离线指尖识别：切页不断相机流，内置 MediaPipe 指尖追踪，指着题目/词语开口即自动红圈标注并附带局部高清放大图。\\n3. 精简并做实「引导讲 / 直接讲」：移除顶部冗余批改档与白纸硬锁，引导讲首轮真正防剧透，检测到手写过程自动先批对错再讲解。",
   "forceUpdate": false
 }

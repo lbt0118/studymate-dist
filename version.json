@@ -1,14 +1,14 @@
 {
-  "versionCode": 52,
-  "versionName": "4.8.0",
+  "versionCode": 53,
+  "versionName": "4.8.1",
   "apkUrls": [
-    "https://gh-proxy.com/https://github.com/lbt0118/studymate-dist/releases/download/v4.8.0/studymate-4.8.0.apk",
-    "https://gh-proxy.org/https://github.com/lbt0118/studymate-dist/releases/download/v4.8.0/studymate-4.8.0.apk",
-    "https://ghproxy.net/https://github.com/lbt0118/studymate-dist/releases/download/v4.8.0/studymate-4.8.0.apk",
-    "https://github.com/lbt0118/studymate-dist/releases/download/v4.8.0/studymate-4.8.0.apk"
+    "https://gh-proxy.com/https://github.com/lbt0118/studymate-dist/releases/download/v4.8.1/studymate-4.8.1.apk",
+    "https://gh-proxy.org/https://github.com/lbt0118/studymate-dist/releases/download/v4.8.1/studymate-4.8.1.apk",
+    "https://ghproxy.net/https://github.com/lbt0118/studymate-dist/releases/download/v4.8.1/studymate-4.8.1.apk",
+    "https://github.com/lbt0118/studymate-dist/releases/download/v4.8.1/studymate-4.8.1.apk"
   ],
-  "sha256": "b94962a10edddeb6e55b8c66e19af3c6544919b5965b93289f3ddf401a97d494",
-  "size": 57378365,
-  "releaseNotes": "1. 全新极简双模型讲题台：超紧凑顶部栏与左上角返回键避开挖孔屏，镜头画面常驻底层，右上角仅悬浮「旋转」「镜像」两枚按钮，移除底部所有冗余操作。\n2. 移除全部离线语音包与按住说话模块：包体精简至 54.7 MB（57,378,365 字节），底部改为正常文本输入框 + 绿色通话 / 红色挂断按钮，点击通话才接入双模型并行服务。\n3. 接入 9 个阿里云真人自然音色（云舒、知夏、小满、晚风、青柚、破晓、麦芽、乌龙、雪松），支持通话外真实 WAV 试听与通话中热切换。\n4. 聚焦式单题「解答」白板 + 首页「最近讲题记录」：提问自动呈现完整题面，右上角小箭头切换历史题目，首页直达最近讲题；双模型严格同步「引导讲 / 直接讲」模式。",
+  "sha256": "212a9b406663ce34a3eaa4efc907eb5966e768bceb5dd59ae5db4f9029cea2ec",
+  "size": 69813902,
+  "releaseNotes": "1. 集成 WebRTC AEC3 纯软件回声消除（MIT 独立原生库，arm64-v8a / x86_64）：即便使用无硬件回声消除的外置 USB 麦克风或大音量外放，也能稳定消除扬声器回声并保留近端插话人声。\n2. 音频链路升级为独立播放队列 + 20ms 切片对齐：24kHz 下行语音经抗混叠多相 FIR 重采样至 16kHz 送入 AEC3 远端参考，再写 AudioTrack（打断瞬间清空队列与参考态）；20ms 采集帧消除后攒满 80ms 上行。\n3. 启用软 AEC3 时自动走 VOICE_RECOGNITION 原始采集通路，避免系统硬件 AEC 二次叠加失真；原生库不可用时自动无缝回退系统硬件 AcousticEchoCanceler。\n4. 新增 3 项真实原生单元测试（35/35 全部通过）：模拟 24kHz→16kHz 房间回声实测 ERLE 达 56.08 dB，双讲纯回声衰减 40.27 dB 且近端人声保留 90.6%。",
   "forceUpdate": false
 }

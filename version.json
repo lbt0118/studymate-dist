@@ -1,12 +1,12 @@
 {
-  "versionCode": 58,
-  "versionName": "5.0.2",
+  "versionCode": 59,
+  "versionName": "5.0.3",
   "apkUrls": [
-    "https://tutor.zhijiujiu.cn/app/studymate-5.0.2.apk",
-    "https://github.com/lbt0118/studymate-dist/releases/download/v5.0.2/studymate-5.0.2.apk"
+    "https://tutor.zhijiujiu.cn/app/studymate-5.0.3.apk",
+    "https://github.com/lbt0118/studymate-dist/releases/download/v5.0.3/studymate-5.0.3.apk"
   ],
-  "sha256": "69f05ed4fdb40a36e9579cf78670c3b15d916f285df4961e46fb31d6c299c247",
+  "sha256": "0c32ff2eef8253302b674edfb60950c0ddf8a49bb0bcfe91ea803c313eedc884",
   "size": 48437797,
-  "releaseNotes": "1. 修复通话中老师声音被残余回声误压音/截断（硬件+WebRTC双层AEC、收紧打断阈值与抗抖动缓冲）\n2. 新增后台视觉模型按需补帧（request_frame）与流式 Gemini 多模型容灾\n3. 彻底阻止把学生口头提问回显为白板题目或泄露原始 JSON",
+  "releaseNotes": "1. 修复通话外放炸麦/破音与杂音（110Hz高通去直流、-5dB余量+软膝限幅、8ms防爆音淡入、连续8抽头半带FIR 24kHz→48kHz原生采样率输出）\n2. 新增句中网络抖动欠载自动恢复预缓冲（避免单次卡顿后连锁爆音）\n3. 服务端升级「渐进式分段引导」：一次讲透一个小知识点并自然停顿确认，全部讲完真诚鼓励",
   "forceUpdate": false
 }

@@ -1,12 +1,12 @@
 {
-  "versionCode": 59,
-  "versionName": "5.0.3",
+  "versionCode": 60,
+  "versionName": "6.0.0",
   "apkUrls": [
-    "https://tutor.zhijiujiu.cn/app/studymate-5.0.3.apk",
-    "https://github.com/lbt0118/studymate-dist/releases/download/v5.0.3/studymate-5.0.3.apk"
+    "https://tutor.zhijiujiu.cn/app/studymate-6.0.0.apk",
+    "https://github.com/lbt0118/studymate-dist/releases/download/v6.0.0/studymate-6.0.0.apk"
   ],
-  "sha256": "0c32ff2eef8253302b674edfb60950c0ddf8a49bb0bcfe91ea803c313eedc884",
-  "size": 48437797,
-  "releaseNotes": "1. 修复通话外放炸麦/破音与杂音（110Hz高通去直流、-5dB余量+软膝限幅、8ms防爆音淡入、连续8抽头半带FIR 24kHz→48kHz原生采样率输出）\n2. 新增句中网络抖动欠载自动恢复预缓冲（避免单次卡顿后连锁爆音）\n3. 服务端升级「渐进式分段引导」：一次讲透一个小知识点并自然停顿确认，全部讲完真诚鼓励",
+  "sha256": "656237442b806c4460af245b559319ab1f053cd0ef9dfddca339fc4bb650e578",
+  "size": 63556473,
+  "releaseNotes": "1. 全面升级为 LiveKit WebRTC + 单一大脑流式实时通话架构（Opus 低码率抗抖动 + 丢包隐藏）\n2. 改由 WebRTC 原生音频引擎独占管理硬件回声消除与音频焦点，告别双重回声消除冲突和句中卡顿断音\n3. 追问与渐进式引导全程走单一大脑纯文本流式通道（零重复扫题、不清空解答白板、自然承接语气词与打断）\n4. 同步升级 9 款实时音色试听与 Qwen3-ASR/TTS 毫秒级语音打断",
   "forceUpdate": false
 }

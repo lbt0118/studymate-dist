@@ -1,14 +1,14 @@
 {
-  "versionCode": 51,
-  "versionName": "4.7.0",
+  "versionCode": 52,
+  "versionName": "4.8.0",
   "apkUrls": [
-    "https://gh-proxy.com/https://github.com/lbt0118/studymate-dist/releases/download/v4.7.0/studymate-4.7.0.apk",
-    "https://gh-proxy.org/https://github.com/lbt0118/studymate-dist/releases/download/v4.7.0/studymate-4.7.0.apk",
-    "https://ghproxy.net/https://github.com/lbt0118/studymate-dist/releases/download/v4.7.0/studymate-4.7.0.apk",
-    "https://github.com/lbt0118/studymate-dist/releases/download/v4.7.0/studymate-4.7.0.apk"
+    "https://gh-proxy.com/https://github.com/lbt0118/studymate-dist/releases/download/v4.8.0/studymate-4.8.0.apk",
+    "https://gh-proxy.org/https://github.com/lbt0118/studymate-dist/releases/download/v4.8.0/studymate-4.8.0.apk",
+    "https://ghproxy.net/https://github.com/lbt0118/studymate-dist/releases/download/v4.8.0/studymate-4.8.0.apk",
+    "https://github.com/lbt0118/studymate-dist/releases/download/v4.8.0/studymate-4.8.0.apk"
   ],
-  "sha256": "c3742215178d353b71fa8efde46d7217c93259de1f16c8b7c439690d9ef0f43c",
-  "size": 94750595,
-  "releaseNotes": "1. 全新模块化双模型并行实时音视频通话：前台接入云端全双工自然语音（支持随时插话打断与自适应长短回复），后台异步对接本地视觉推理大模型，1 FPS 智能抽帧 + 指尖指题局部放大。\n2. 无需等待 275MB 离线语音包即可直接开启实时通话，离线语音包仅作按住说话与断网备用（同步修复 600ms 漏开头与打断死锁）。\n3. 修复竖屏从「镜头」切换到「解答」闪退问题，保持相机后台常驻不断流。\n4. 精简讲题台：移除镜头下方冗余的「拍单题讲解」「整页批改」「PDF」按钮，统一通过自然语音对话触发白板规范板书与整页批改。",
+  "sha256": "b94962a10edddeb6e55b8c66e19af3c6544919b5965b93289f3ddf401a97d494",
+  "size": 57378365,
+  "releaseNotes": "1. 全新极简双模型讲题台：超紧凑顶部栏与左上角返回键避开挖孔屏，镜头画面常驻底层，右上角仅悬浮「旋转」「镜像」两枚按钮，移除底部所有冗余操作。\n2. 移除全部离线语音包与按住说话模块：包体精简至 54.7 MB（57,378,365 字节），底部改为正常文本输入框 + 绿色通话 / 红色挂断按钮，点击通话才接入双模型并行服务。\n3. 接入 9 个阿里云真人自然音色（云舒、知夏、小满、晚风、青柚、破晓、麦芽、乌龙、雪松），支持通话外真实 WAV 试听与通话中热切换。\n4. 聚焦式单题「解答」白板 + 首页「最近讲题记录」：提问自动呈现完整题面，右上角小箭头切换历史题目，首页直达最近讲题；双模型严格同步「引导讲 / 直接讲」模式。",
   "forceUpdate": false
 }

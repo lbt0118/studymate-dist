@@ -1,14 +1,14 @@
 {
-  "versionCode": 54,
-  "versionName": "4.8.2",
+  "versionCode": 55,
+  "versionName": "4.9.0",
   "apkUrls": [
-    "https://gh-proxy.com/https://github.com/lbt0118/studymate-dist/releases/download/v4.8.2/studymate-4.8.2.apk",
-    "https://gh-proxy.org/https://github.com/lbt0118/studymate-dist/releases/download/v4.8.2/studymate-4.8.2.apk",
-    "https://ghproxy.net/https://github.com/lbt0118/studymate-dist/releases/download/v4.8.2/studymate-4.8.2.apk",
-    "https://github.com/lbt0118/studymate-dist/releases/download/v4.8.2/studymate-4.8.2.apk"
+    "https://gh-proxy.com/https://github.com/lbt0118/studymate-dist/releases/download/v4.9.0/studymate-4.9.0.apk",
+    "https://gh-proxy.org/https://github.com/lbt0118/studymate-dist/releases/download/v4.9.0/studymate-4.9.0.apk",
+    "https://ghproxy.net/https://github.com/lbt0118/studymate-dist/releases/download/v4.9.0/studymate-4.9.0.apk",
+    "https://github.com/lbt0118/studymate-dist/releases/download/v4.9.0/studymate-4.9.0.apk"
   ],
-  "sha256": "d579abf480e4d88e01491fc818af370bac65731bbea2bf3ba9d103ffff52edc0",
+  "sha256": "a2aa4ae7bacbd86d6880b20e6dd3e0d34967904f89eb3178072af389af480393",
   "size": 69830286,
-  "releaseNotes": "1. 修复实时通话不回复与误打断：采集端改用 VOICE_COMMUNICATION 且不强绑内置子麦克风节点（保留 WebRTC AEC3 软回声消除，避免双重 AEC）；修复双工转写尾包误清空 AI 回复开头的问题（增加 900ms 保护窗）；新增「正在接通 / 已接通请说话 / 后台深度解题 / AI 回答中」状态条与动态音量点。\n2. 首页「最近讲题记录」升级为独立入口板块，点击进入全新完整历史页：本地容量扩至 100 道，支持学科筛选、时间显示、单条删除与确认清空，从历史打开解答后返回自动回到历史页。",
+  "releaseNotes": "1. 实时语音通话响应大幅提速：修复双模型重复委派导致本地 95B 排队耗时翻倍的问题；新增流式 spokenFirst 首句优先播报（首句约 3.8s 开口，板书后台同步补全）；同一题纯文字追问自动跳过图像编码实现更快响应；默认采用 low 档，仅证明/质疑等难题自动升至 high 档。\n2. 消除通话中间掉字与断续：放宽服务端静音门限并延长尾音保持窗；手机端下行新增 120ms 抖动预缓冲；摄像头 JPEG 抽帧改走独立 HTTP /ws/frame 通道，不再阻塞音频流。\n3. 接近原生电话的打断与交互细节：基于 WebRTC AEC3 的两阶段本地打断（80ms 轻压低音量防咳嗽误掐，160ms 确认后 40ms 淡出并截断上下文）；新增接通/挂断轻提示音、通话中屏幕常亮与独占音频焦点、5 根双向声波状态条、以及后台看题时相机边缘呼吸流光确认；看题超过 750ms 时自动播放轮换口语垫词消除冷场。",
   "forceUpdate": false
 }

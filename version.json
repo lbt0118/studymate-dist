@@ -1,14 +1,14 @@
 {
-  "versionCode": 55,
-  "versionName": "4.9.0",
+  "versionCode": 56,
+  "versionName": "5.0.0",
   "apkUrls": [
-    "https://gh-proxy.com/https://github.com/lbt0118/studymate-dist/releases/download/v4.9.0/studymate-4.9.0.apk",
-    "https://gh-proxy.org/https://github.com/lbt0118/studymate-dist/releases/download/v4.9.0/studymate-4.9.0.apk",
-    "https://ghproxy.net/https://github.com/lbt0118/studymate-dist/releases/download/v4.9.0/studymate-4.9.0.apk",
-    "https://github.com/lbt0118/studymate-dist/releases/download/v4.9.0/studymate-4.9.0.apk"
+    "https://gh-proxy.com/https://github.com/lbt0118/studymate-dist/releases/download/v5.0.0/studymate-5.0.0.apk",
+    "https://gh-proxy.org/https://github.com/lbt0118/studymate-dist/releases/download/v5.0.0/studymate-5.0.0.apk",
+    "https://ghproxy.net/https://github.com/lbt0118/studymate-dist/releases/download/v5.0.0/studymate-5.0.0.apk",
+    "https://github.com/lbt0118/studymate-dist/releases/download/v5.0.0/studymate-5.0.0.apk"
   ],
-  "sha256": "a2aa4ae7bacbd86d6880b20e6dd3e0d34967904f89eb3178072af389af480393",
-  "size": 69830286,
-  "releaseNotes": "1. 实时语音通话响应大幅提速：修复双模型重复委派导致本地 95B 排队耗时翻倍的问题；新增流式 spokenFirst 首句优先播报（首句约 3.8s 开口，板书后台同步补全）；同一题纯文字追问自动跳过图像编码实现更快响应；默认采用 low 档，仅证明/质疑等难题自动升至 high 档。\n2. 消除通话中间掉字与断续：放宽服务端静音门限并延长尾音保持窗；手机端下行新增 120ms 抖动预缓冲；摄像头 JPEG 抽帧改走独立 HTTP /ws/frame 通道，不再阻塞音频流。\n3. 接近原生电话的打断与交互细节：基于 WebRTC AEC3 的两阶段本地打断（80ms 轻压低音量防咳嗽误掐，160ms 确认后 40ms 淡出并截断上下文）；新增接通/挂断轻提示音、通话中屏幕常亮与独占音频焦点、5 根双向声波状态条、以及后台看题时相机边缘呼吸流光确认；看题超过 750ms 时自动播放轮换口语垫词消除冷场。",
+  "sha256": "c4571ba3b9701560315271fe199f14864ea9cfec0616ee7b59e9285fa79daa64",
+  "size": 48437797,
+  "releaseNotes": "1. 彻底解决通话「一卡一卡」断续：按阿里云实测 3×160ms 突发节奏重构播放抖动缓冲（320ms AudioTrack + 300ms 首包预缓冲，仅真断流 ≥500ms 才重缓冲）；服务端提高静音门限并延长尾音窗消除句中闪烁。\n2. 瞬时硬件降音 + 滑窗打断零残留：升级 8 帧滑窗检测（容忍中文词间气口），插话 60ms 内通过 AudioTrack.setVolume 直降至 8%（-22dB）瞬时生效；服务端打断后屏蔽残留旧音频包（实测 staleAudio=0）。\n3. 大模型极简流式协议提速至 1.4-2.6s 首句开口：去掉繁琐 JSON 改用极简 4/5 标签纯文本流式输出（纯文字解题约 1.9-3.4s 完成，引导讲不剧透答案）；补齐“第三点怎么写”等追问与纠错重看意图。\n4. 废片与无题双道安检门：本地快速拦截全暗/模糊帧（0.2s 语音提醒，不浪费算力）；清晰但非题目画面（如桌面/被子）不瞎编、不覆盖白板。\n5. 移除指尖追踪与 MediaPipe 依赖：安装包由 66.6MB 瘦身至 46.2MB（-20.4MB），通话更轻更稳。",
   "forceUpdate": false
 }

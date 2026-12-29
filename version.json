@@ -1,14 +1,14 @@
 {
-  "versionCode": 53,
-  "versionName": "4.8.1",
+  "versionCode": 54,
+  "versionName": "4.8.2",
   "apkUrls": [
-    "https://gh-proxy.com/https://github.com/lbt0118/studymate-dist/releases/download/v4.8.1/studymate-4.8.1.apk",
-    "https://gh-proxy.org/https://github.com/lbt0118/studymate-dist/releases/download/v4.8.1/studymate-4.8.1.apk",
-    "https://ghproxy.net/https://github.com/lbt0118/studymate-dist/releases/download/v4.8.1/studymate-4.8.1.apk",
-    "https://github.com/lbt0118/studymate-dist/releases/download/v4.8.1/studymate-4.8.1.apk"
+    "https://gh-proxy.com/https://github.com/lbt0118/studymate-dist/releases/download/v4.8.2/studymate-4.8.2.apk",
+    "https://gh-proxy.org/https://github.com/lbt0118/studymate-dist/releases/download/v4.8.2/studymate-4.8.2.apk",
+    "https://ghproxy.net/https://github.com/lbt0118/studymate-dist/releases/download/v4.8.2/studymate-4.8.2.apk",
+    "https://github.com/lbt0118/studymate-dist/releases/download/v4.8.2/studymate-4.8.2.apk"
   ],
-  "sha256": "212a9b406663ce34a3eaa4efc907eb5966e768bceb5dd59ae5db4f9029cea2ec",
-  "size": 69813902,
-  "releaseNotes": "1. 集成 WebRTC AEC3 纯软件回声消除（MIT 独立原生库，arm64-v8a / x86_64）：即便使用无硬件回声消除的外置 USB 麦克风或大音量外放，也能稳定消除扬声器回声并保留近端插话人声。\n2. 音频链路升级为独立播放队列 + 20ms 切片对齐：24kHz 下行语音经抗混叠多相 FIR 重采样至 16kHz 送入 AEC3 远端参考，再写 AudioTrack（打断瞬间清空队列与参考态）；20ms 采集帧消除后攒满 80ms 上行。\n3. 启用软 AEC3 时自动走 VOICE_RECOGNITION 原始采集通路，避免系统硬件 AEC 二次叠加失真；原生库不可用时自动无缝回退系统硬件 AcousticEchoCanceler。\n4. 新增 3 项真实原生单元测试（35/35 全部通过）：模拟 24kHz→16kHz 房间回声实测 ERLE 达 56.08 dB，双讲纯回声衰减 40.27 dB 且近端人声保留 90.6%。",
+  "sha256": "d579abf480e4d88e01491fc818af370bac65731bbea2bf3ba9d103ffff52edc0",
+  "size": 69830286,
+  "releaseNotes": "1. 修复实时通话不回复与误打断：采集端改用 VOICE_COMMUNICATION 且不强绑内置子麦克风节点（保留 WebRTC AEC3 软回声消除，避免双重 AEC）；修复双工转写尾包误清空 AI 回复开头的问题（增加 900ms 保护窗）；新增「正在接通 / 已接通请说话 / 后台深度解题 / AI 回答中」状态条与动态音量点。\n2. 首页「最近讲题记录」升级为独立入口板块，点击进入全新完整历史页：本地容量扩至 100 道，支持学科筛选、时间显示、单条删除与确认清空，从历史打开解答后返回自动回到历史页。",
   "forceUpdate": false
 }

@@ -1,13 +1,12 @@
 {
-  "versionCode": 57,
-  "versionName": "5.0.1",
+  "versionCode": 58,
+  "versionName": "5.0.2",
   "apkUrls": [
-    "https://tutor.zhijiujiu.cn/app/studymate-5.0.1.apk",
-    "https://ghproxy.net/https://github.com/lbt0118/studymate-dist/releases/download/v5.0.1/studymate-5.0.1.apk",
-    "https://github.com/lbt0118/studymate-dist/releases/download/v5.0.1/studymate-5.0.1.apk"
+    "https://tutor.zhijiujiu.cn/app/studymate-5.0.2.apk",
+    "https://github.com/lbt0118/studymate-dist/releases/download/v5.0.2/studymate-5.0.2.apk"
   ],
-  "sha256": "1cbcab331883c9ce115a7472b23e857ffee191bd1144b2c3221367c027e6301e",
+  "sha256": "69f05ed4fdb40a36e9579cf78670c3b15d916f285df4961e46fb31d6c299c247",
   "size": 48437797,
-  "releaseNotes": "1. 修复语音「破音 / 重音 / 一次俩人说话」：AudioTrack 改回 120ms 均匀节拍并保留 260ms 软件抖动预缓冲，确保 WebRTC AEC3 远端参考与真实扬声器严格同步；去掉麦克风线程锁竞争，改为播放线程零爆音线性降音；接回迟到的 delegationId 并阻止占位垫词/重试与原回复重叠。\n2. 接通自动打招呼：通话连接 ready 后 300ms 主动轻声问好（若你先开口会自动取消）。\n3. 修复「我的话变成题目」Bug：95B 流式 max_tokens 提至 2400，禁止空内容把提问回显成题干。\n4. 大幅提速更新下载：自建台湾节点 tutor.zhijiujiu.cn 直链托管 APK 并支持 HTTP/2 206 八线程断点续传，设为第一下载源。",
+  "releaseNotes": "1. 修复通话中老师声音被残余回声误压音/截断（硬件+WebRTC双层AEC、收紧打断阈值与抗抖动缓冲）\n2. 新增后台视觉模型按需补帧（request_frame）与流式 Gemini 多模型容灾\n3. 彻底阻止把学生口头提问回显为白板题目或泄露原始 JSON",
   "forceUpdate": false
 }

@@ -1,14 +1,13 @@
 {
-  "versionCode": 56,
-  "versionName": "5.0.0",
+  "versionCode": 57,
+  "versionName": "5.0.1",
   "apkUrls": [
-    "https://gh-proxy.com/https://github.com/lbt0118/studymate-dist/releases/download/v5.0.0/studymate-5.0.0.apk",
-    "https://gh-proxy.org/https://github.com/lbt0118/studymate-dist/releases/download/v5.0.0/studymate-5.0.0.apk",
-    "https://ghproxy.net/https://github.com/lbt0118/studymate-dist/releases/download/v5.0.0/studymate-5.0.0.apk",
-    "https://github.com/lbt0118/studymate-dist/releases/download/v5.0.0/studymate-5.0.0.apk"
+    "https://tutor.zhijiujiu.cn/app/studymate-5.0.1.apk",
+    "https://ghproxy.net/https://github.com/lbt0118/studymate-dist/releases/download/v5.0.1/studymate-5.0.1.apk",
+    "https://github.com/lbt0118/studymate-dist/releases/download/v5.0.1/studymate-5.0.1.apk"
   ],
-  "sha256": "c4571ba3b9701560315271fe199f14864ea9cfec0616ee7b59e9285fa79daa64",
+  "sha256": "1cbcab331883c9ce115a7472b23e857ffee191bd1144b2c3221367c027e6301e",
   "size": 48437797,
-  "releaseNotes": "1. 彻底解决通话「一卡一卡」断续：按阿里云实测 3×160ms 突发节奏重构播放抖动缓冲（320ms AudioTrack + 300ms 首包预缓冲，仅真断流 ≥500ms 才重缓冲）；服务端提高静音门限并延长尾音窗消除句中闪烁。\n2. 瞬时硬件降音 + 滑窗打断零残留：升级 8 帧滑窗检测（容忍中文词间气口），插话 60ms 内通过 AudioTrack.setVolume 直降至 8%（-22dB）瞬时生效；服务端打断后屏蔽残留旧音频包（实测 staleAudio=0）。\n3. 大模型极简流式协议提速至 1.4-2.6s 首句开口：去掉繁琐 JSON 改用极简 4/5 标签纯文本流式输出（纯文字解题约 1.9-3.4s 完成，引导讲不剧透答案）；补齐“第三点怎么写”等追问与纠错重看意图。\n4. 废片与无题双道安检门：本地快速拦截全暗/模糊帧（0.2s 语音提醒，不浪费算力）；清晰但非题目画面（如桌面/被子）不瞎编、不覆盖白板。\n5. 移除指尖追踪与 MediaPipe 依赖：安装包由 66.6MB 瘦身至 46.2MB（-20.4MB），通话更轻更稳。",
+  "releaseNotes": "1. 修复语音「破音 / 重音 / 一次俩人说话」：AudioTrack 改回 120ms 均匀节拍并保留 260ms 软件抖动预缓冲，确保 WebRTC AEC3 远端参考与真实扬声器严格同步；去掉麦克风线程锁竞争，改为播放线程零爆音线性降音；接回迟到的 delegationId 并阻止占位垫词/重试与原回复重叠。\n2. 接通自动打招呼：通话连接 ready 后 300ms 主动轻声问好（若你先开口会自动取消）。\n3. 修复「我的话变成题目」Bug：95B 流式 max_tokens 提至 2400，禁止空内容把提问回显成题干。\n4. 大幅提速更新下载：自建台湾节点 tutor.zhijiujiu.cn 直链托管 APK 并支持 HTTP/2 206 八线程断点续传，设为第一下载源。",
   "forceUpdate": false
 }

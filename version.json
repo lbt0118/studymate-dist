@@ -1,12 +1,14 @@
 {
-  "versionCode": 72,
-  "versionName": "7.1.0",
+  "versionCode": 74,
+  "versionName": "7.2.1",
   "apkUrls": [
-    "https://tutor.zhijiujiu.cn/app/studymate-7.1.0.apk",
-    "https://github.com/lbt0118/studymate-dist/releases/download/v7.1.0/studymate-7.1.0.apk"
+    "https://gh-proxy.com/https://github.com/lbt0118/studymate-dist/releases/download/v7.2.1/studymate-7.2.1.apk",
+    "https://gh-proxy.org/https://github.com/lbt0118/studymate-dist/releases/download/v7.2.1/studymate-7.2.1.apk",
+    "https://ghproxy.net/https://github.com/lbt0118/studymate-dist/releases/download/v7.2.1/studymate-7.2.1.apk",
+    "https://github.com/lbt0118/studymate-dist/releases/download/v7.2.1/studymate-7.2.1.apk"
   ],
-  "size": 46586526,
-  "sha256": "a052de83e1007058021e4f6e3537dbff2463fdf94ceb347c2234ecb956f37c2e",
-  "releaseNotes": "全新视频课堂、引导板书、中文分年级学习与复习。优化语音打断，支持 USB 高拍仪。升级后请使用新版家长端生成的八位登录码重新配对。旧版学习功能和档案不会自动迁移。",
+  "sha256": "c91361dcfbad698251e96cf4ebcfe97132c859df8d74399313aaf1de905d5482",
+  "size": 46975622,
+  "releaseNotes": "学生端 7.2.1：语音打断修复（短句判定提前至强语音帧驱动+声纹校验），配合新版语音服务测试。",
   "forceUpdate": false
 }

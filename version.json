@@ -1,15 +1,15 @@
 {
-  "versionCode": 77,
-  "versionName": "7.3.0",
+  "versionCode": 80,
+  "versionName": "7.6.0",
   "apkUrls": [
-    "https://tutor.zhijiujiu.cn/app/studymate-7.3.0.apk",
-    "https://gh-proxy.com/https://github.com/lbt0118/studymate-dist/releases/download/v7.3.0/studymate-7.3.0.apk",
-    "https://gh-proxy.org/https://github.com/lbt0118/studymate-dist/releases/download/v7.3.0/studymate-7.3.0.apk",
-    "https://ghproxy.net/https://github.com/lbt0118/studymate-dist/releases/download/v7.3.0/studymate-7.3.0.apk",
-    "https://github.com/lbt0118/studymate-dist/releases/download/v7.3.0/studymate-7.3.0.apk"
+    "https://tutor.zhijiujiu.cn/app/studymate-7.6.0.apk",
+    "https://gh-proxy.com/https://github.com/lbt0118/studymate-dist/releases/download/v7.6.0/studymate-7.6.0.apk",
+    "https://gh-proxy.org/https://github.com/lbt0118/studymate-dist/releases/download/v7.6.0/studymate-7.6.0.apk",
+    "https://ghproxy.net/https://github.com/lbt0118/studymate-dist/releases/download/v7.6.0/studymate-7.6.0.apk",
+    "https://github.com/lbt0118/studymate-dist/releases/download/v7.6.0/studymate-7.6.0.apk"
   ],
-  "size": 50517069,
-  "sha256": "3172583321b50358491819a9772d955cce9f1582af8f06b3e1aaae69d92a1c20",
-  "releaseNotes": "StudyMate 课堂全新深蓝首页，新增文字聊天、写作草稿和个人记忆。个人记忆用于文字聊天与写作，视频通话保持原样。",
+  "size": 50635893,
+  "sha256": "e5c86115102508d31f4e9e2acd7a16fa4be501fbc0354efe89599992d607f6b7",
+  "releaseNotes": "优化通话中的引导讲解、白板刷新和语音球，字幕可滚动，恢复手动检查更新。新增动态、自动记忆和问答记录。",
   "forceUpdate": false
 }

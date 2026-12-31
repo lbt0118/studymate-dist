@@ -1,15 +1,15 @@
 {
-  "versionCode": 12,
-  "versionName": "3.0.2",
+  "versionCode": 14,
+  "versionName": "3.1.1",
   "apkUrls": [
-    "https://tutor.zhijiujiu.cn/app/studymate-parent-3.0.2.apk",
-    "https://gh-proxy.com/https://github.com/lbt0118/studymate-dist/releases/download/v7.3.0/studymate-parent-3.0.2.apk",
-    "https://gh-proxy.org/https://github.com/lbt0118/studymate-dist/releases/download/v7.3.0/studymate-parent-3.0.2.apk",
-    "https://ghproxy.net/https://github.com/lbt0118/studymate-dist/releases/download/v7.3.0/studymate-parent-3.0.2.apk",
-    "https://github.com/lbt0118/studymate-dist/releases/download/v7.3.0/studymate-parent-3.0.2.apk"
+    "https://tutor.zhijiujiu.cn/app/studymate-parent-3.1.1.apk",
+    "https://gh-proxy.com/https://github.com/lbt0118/studymate-dist/releases/download/v7.6.0/studymate-parent-3.1.1.apk",
+    "https://gh-proxy.org/https://github.com/lbt0118/studymate-dist/releases/download/v7.6.0/studymate-parent-3.1.1.apk",
+    "https://ghproxy.net/https://github.com/lbt0118/studymate-dist/releases/download/v7.6.0/studymate-parent-3.1.1.apk",
+    "https://github.com/lbt0118/studymate-dist/releases/download/v7.6.0/studymate-parent-3.1.1.apk"
   ],
-  "size": 1234146,
-  "sha256": "6405ad459fcfdc7bfed4e091bdb1626a8a7765b111279033688e81528bc13726",
-  "releaseNotes": "统一 StudyMate 家庭应用名称。",
+  "size": 1250702,
+  "sha256": "7dcd66837642af59546cabfbbc80377f1594f6d8a583461c5a997476646e9f80",
+  "releaseNotes": "点击孩子卡片查看学习进展、近七天的变化和家庭建议。",
   "forceUpdate": false
 }

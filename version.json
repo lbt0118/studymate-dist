@@ -1,12 +1,12 @@
 {
-  "versionCode": 62,
-  "versionName": "6.2.0",
+  "versionCode": 72,
+  "versionName": "7.1.0",
   "apkUrls": [
-    "https://tutor.zhijiujiu.cn/app/studymate-6.2.0.apk",
-    "https://github.com/lbt0118/studymate-dist/releases/download/v6.2.0/studymate-6.2.0.apk"
+    "https://tutor.zhijiujiu.cn/app/studymate-7.1.0.apk",
+    "https://github.com/lbt0118/studymate-dist/releases/download/v7.1.0/studymate-7.1.0.apk"
   ],
-  "sha256": "1def9b124e8fd58985fc882ff8d1dd59187dd59c95f27cfd5092f1b01c40bd4d",
-  "size": 48438637,
-  "releaseNotes": "修复镜头与解答切换时视频关闭、语音问题不上板的问题。口头引导聚焦考点，一次只推进一步。解答板显示题意和提示，切到直接讲查看完整步骤和代码，支持复制与历史回看。",
+  "size": 46586526,
+  "sha256": "a052de83e1007058021e4f6e3537dbff2463fdf94ceb347c2234ecb956f37c2e",
+  "releaseNotes": "全新视频课堂、引导板书、中文分年级学习与复习。优化语音打断，支持 USB 高拍仪。升级后请使用新版家长端生成的八位登录码重新配对。旧版学习功能和档案不会自动迁移。",
   "forceUpdate": false
 }

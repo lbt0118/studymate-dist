@@ -1,14 +1,14 @@
 {
-  "versionCode": 74,
-  "versionName": "7.2.1",
+  "versionCode": 75,
+  "versionName": "7.2.2",
   "apkUrls": [
-    "https://gh-proxy.com/https://github.com/lbt0118/studymate-dist/releases/download/v7.2.1/studymate-7.2.1.apk",
-    "https://gh-proxy.org/https://github.com/lbt0118/studymate-dist/releases/download/v7.2.1/studymate-7.2.1.apk",
-    "https://ghproxy.net/https://github.com/lbt0118/studymate-dist/releases/download/v7.2.1/studymate-7.2.1.apk",
-    "https://github.com/lbt0118/studymate-dist/releases/download/v7.2.1/studymate-7.2.1.apk"
+    "https://gh-proxy.com/https://github.com/lbt0118/studymate-dist/releases/download/v7.2.2/studymate-7.2.2.apk",
+    "https://gh-proxy.org/https://github.com/lbt0118/studymate-dist/releases/download/v7.2.2/studymate-7.2.2.apk",
+    "https://ghproxy.net/https://github.com/lbt0118/studymate-dist/releases/download/v7.2.2/studymate-7.2.2.apk",
+    "https://github.com/lbt0118/studymate-dist/releases/download/v7.2.2/studymate-7.2.2.apk"
   ],
-  "sha256": "c91361dcfbad698251e96cf4ebcfe97132c859df8d74399313aaf1de905d5482",
+  "sha256": "317462a74c04fc1ad42f445ce7537d640399c812df66d30b43a888c3794ce1fb",
   "size": 46975622,
-  "releaseNotes": "学生端 7.2.1：语音打断修复（短句判定提前至强语音帧驱动+声纹校验），配合新版语音服务测试。",
+  "releaseNotes": "学生端 7.2.2：内置手动检查更新入口（我的→设备），每次回到前台自动检查更新。",
   "forceUpdate": false
 }

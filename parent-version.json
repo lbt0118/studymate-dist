@@ -2,11 +2,13 @@
   "versionCode": 11,
   "versionName": "3.0.1",
   "apkUrls": [
-    "https://tutor.zhijiujiu.cn/app/studymate-parent-3.0.1.apk",
-    "https://github.com/lbt0118/studymate-dist/releases/download/v7.1.0/studymate-parent-3.0.1.apk"
+    "https://gh-proxy.com/https://github.com/lbt0118/studymate-dist/releases/download/v7.2.1/studymate-parent-3.0.1.apk",
+    "https://gh-proxy.org/https://github.com/lbt0118/studymate-dist/releases/download/v7.2.1/studymate-parent-3.0.1.apk",
+    "https://ghproxy.net/https://github.com/lbt0118/studymate-dist/releases/download/v7.2.1/studymate-parent-3.0.1.apk",
+    "https://github.com/lbt0118/studymate-dist/releases/download/v7.2.1/studymate-parent-3.0.1.apk"
   ],
-  "size": 1234146,
   "sha256": "2a24bb054fedd456c4184448c2c96966479785fe4fbd01b8bca7ab07cd86d68d",
-  "releaseNotes": "全新家庭账号、注册和多孩子管理。修复添加孩子与年级选择界面。请重新注册并生成学生登录码，旧版远程管理功能已移除。",
+  "size": 1234146,
+  "releaseNotes": "家长端 3.0.1：随学生端同步发布。",
   "forceUpdate": false
 }

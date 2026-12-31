@@ -1,12 +1,12 @@
 {
-  "versionCode": 71,
-  "versionName": "7.0.0-beta.1",
+  "versionCode": 62,
+  "versionName": "6.2.0",
   "apkUrls": [
-    "https://tutor.zhijiujiu.cn/app/studymate-7.0.0-beta.1.apk",
-    "https://github.com/lbt0118/studymate-dist/releases/download/v7.0.0-beta.1/studymate-7.0.0-beta.1.apk"
+    "https://tutor.zhijiujiu.cn/app/studymate-6.2.0.apk",
+    "https://github.com/lbt0118/studymate-dist/releases/download/v6.2.0/studymate-6.2.0.apk"
   ],
-  "sha256": "6cf9fad40b3cc42267edcefbc5d5c58dcf77b35a0423d9679b9abf20831c527e",
-  "size": 40165321,
-  "releaseNotes": "M0–M2 内测版：统一课堂四布局（自由交流/看作业/讲解白板/25分钟专注陪伴）、抽象语音球、函数图像交互实验台（含方程解析兜底与平滑滑块）、代码块围栏剥离与一键复制、锁题开关、引导/直接切换及按钮对比度优化。",
+  "sha256": "1def9b124e8fd58985fc882ff8d1dd59187dd59c95f27cfd5092f1b01c40bd4d",
+  "size": 48438637,
+  "releaseNotes": "修复镜头与解答切换时视频关闭、语音问题不上板的问题。口头引导聚焦考点，一次只推进一步。解答板显示题意和提示，切到直接讲查看完整步骤和代码，支持复制与历史回看。",
   "forceUpdate": false
 }

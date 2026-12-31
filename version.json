@@ -1,14 +1,14 @@
 {
-  "versionCode": 75,
-  "versionName": "7.2.2",
+  "versionCode": 76,
+  "versionName": "7.2.3",
   "apkUrls": [
-    "https://gh-proxy.com/https://github.com/lbt0118/studymate-dist/releases/download/v7.2.2/studymate-7.2.2.apk",
-    "https://gh-proxy.org/https://github.com/lbt0118/studymate-dist/releases/download/v7.2.2/studymate-7.2.2.apk",
-    "https://ghproxy.net/https://github.com/lbt0118/studymate-dist/releases/download/v7.2.2/studymate-7.2.2.apk",
-    "https://github.com/lbt0118/studymate-dist/releases/download/v7.2.2/studymate-7.2.2.apk"
+    "https://gh-proxy.com/https://github.com/lbt0118/studymate-dist/releases/download/v7.2.3/studymate-7.2.3.apk",
+    "https://gh-proxy.org/https://github.com/lbt0118/studymate-dist/releases/download/v7.2.3/studymate-7.2.3.apk",
+    "https://ghproxy.net/https://github.com/lbt0118/studymate-dist/releases/download/v7.2.3/studymate-7.2.3.apk",
+    "https://github.com/lbt0118/studymate-dist/releases/download/v7.2.3/studymate-7.2.3.apk"
   ],
-  "sha256": "317462a74c04fc1ad42f445ce7537d640399c812df66d30b43a888c3794ce1fb",
-  "size": 46975622,
-  "releaseNotes": "学生端 7.2.2：内置手动检查更新入口（我的→设备），每次回到前台自动检查更新。",
+  "sha256": "c2df0530d2fafa74da7278d89724f803b20f6bf3c9b9f002aaa7f4ded3d6f39f",
+  "size": 50780046,
+  "releaseNotes": "板书重做：大格纸板（横屏68%）、手写体、步骤箭头串联、答案红色手绘框；相机预览支持捏合缩放/拖动/双击复位。",
   "forceUpdate": false
 }

@@ -1,12 +1,12 @@
 {
-  "versionCode": 60,
-  "versionName": "6.0.0",
+  "versionCode": 61,
+  "versionName": "6.1.0",
   "apkUrls": [
-    "https://tutor.zhijiujiu.cn/app/studymate-6.0.0.apk",
-    "https://github.com/lbt0118/studymate-dist/releases/download/v6.0.0/studymate-6.0.0.apk"
+    "https://tutor.zhijiujiu.cn/app/studymate-6.1.0.apk",
+    "https://github.com/lbt0118/studymate-dist/releases/download/v6.1.0/studymate-6.1.0.apk"
   ],
-  "sha256": "656237442b806c4460af245b559319ab1f053cd0ef9dfddca339fc4bb650e578",
-  "size": 63556473,
-  "releaseNotes": "1. 全面升级为 LiveKit WebRTC + 单一大脑流式实时通话架构（Opus 低码率抗抖动 + 丢包隐藏）\n2. 改由 WebRTC 原生音频引擎独占管理硬件回声消除与音频焦点，告别双重回声消除冲突和句中卡顿断音\n3. 追问与渐进式引导全程走单一大脑纯文本流式通道（零重复扫题、不清空解答白板、自然承接语气词与打断）\n4. 同步升级 9 款实时音色试听与 Qwen3-ASR/TTS 毫秒级语音打断",
+  "sha256": "70dfab59ccbddac28b05d9fdeee1e7c352766d576d8c0e3cf69bad6b07fda54e",
+  "size": 48422253,
+  "releaseNotes": "陪伴学习支持公网语音和视频辅导。接通后点“开启视频”，等画面就绪即可提问。沿用引导讲、直接讲，支持结合年级和当前题目答疑。声纹录入和灵敏度移到设置，默认无需录入。移除拍题和扫描滤波入口。",
   "forceUpdate": false
 }

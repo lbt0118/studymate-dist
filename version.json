@@ -1,12 +1,12 @@
 {
-  "versionCode": 61,
-  "versionName": "6.1.0",
+  "versionCode": 62,
+  "versionName": "6.2.0",
   "apkUrls": [
-    "https://tutor.zhijiujiu.cn/app/studymate-6.1.0.apk",
-    "https://github.com/lbt0118/studymate-dist/releases/download/v6.1.0/studymate-6.1.0.apk"
+    "https://tutor.zhijiujiu.cn/app/studymate-6.2.0.apk",
+    "https://github.com/lbt0118/studymate-dist/releases/download/v6.2.0/studymate-6.2.0.apk"
   ],
-  "sha256": "70dfab59ccbddac28b05d9fdeee1e7c352766d576d8c0e3cf69bad6b07fda54e",
-  "size": 48422253,
-  "releaseNotes": "陪伴学习支持公网语音和视频辅导。接通后点“开启视频”，等画面就绪即可提问。沿用引导讲、直接讲，支持结合年级和当前题目答疑。声纹录入和灵敏度移到设置，默认无需录入。移除拍题和扫描滤波入口。",
+  "sha256": "1def9b124e8fd58985fc882ff8d1dd59187dd59c95f27cfd5092f1b01c40bd4d",
+  "size": 48438637,
+  "releaseNotes": "修复镜头与解答切换时视频关闭、语音问题不上板的问题。口头引导聚焦考点，一次只推进一步。解答板显示题意和提示，切到直接讲查看完整步骤和代码，支持复制与历史回看。",
   "forceUpdate": false
 }

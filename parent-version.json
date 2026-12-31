@@ -2,13 +2,13 @@
   "versionCode": 11,
   "versionName": "3.0.1",
   "apkUrls": [
-    "https://gh-proxy.com/https://github.com/lbt0118/studymate-dist/releases/download/v7.2.1/studymate-parent-3.0.1.apk",
-    "https://gh-proxy.org/https://github.com/lbt0118/studymate-dist/releases/download/v7.2.1/studymate-parent-3.0.1.apk",
-    "https://ghproxy.net/https://github.com/lbt0118/studymate-dist/releases/download/v7.2.1/studymate-parent-3.0.1.apk",
-    "https://github.com/lbt0118/studymate-dist/releases/download/v7.2.1/studymate-parent-3.0.1.apk"
+    "https://gh-proxy.com/https://github.com/lbt0118/studymate-dist/releases/download/v7.2.2/studymate-parent-3.0.1.apk",
+    "https://gh-proxy.org/https://github.com/lbt0118/studymate-dist/releases/download/v7.2.2/studymate-parent-3.0.1.apk",
+    "https://ghproxy.net/https://github.com/lbt0118/studymate-dist/releases/download/v7.2.2/studymate-parent-3.0.1.apk",
+    "https://github.com/lbt0118/studymate-dist/releases/download/v7.2.2/studymate-parent-3.0.1.apk"
   ],
-  "sha256": "2a24bb054fedd456c4184448c2c96966479785fe4fbd01b8bca7ab07cd86d68d",
+  "sha256": "19a42fc79914737c8ffee9529506785c7bb9bca194e1311f60b63f1cd4090db5",
   "size": 1234146,
-  "releaseNotes": "家长端 3.0.1：随学生端同步发布。",
+  "releaseNotes": "家长端 3.0.1：同步发布，新增首页检查更新入口。",
   "forceUpdate": false
 }

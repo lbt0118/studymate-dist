@@ -1,15 +1,15 @@
 {
-  "versionCode": 86,
-  "versionName": "7.9.2",
+  "versionCode": 88,
+  "versionName": "7.9.4",
   "apkUrls": [
-    "https://tutor.zhijiujiu.cn/app/studymate-7.9.2.apk",
-    "https://gh-proxy.com/https://github.com/lbt0118/studymate-dist/releases/download/v7.9.2/studymate-7.9.2.apk",
-    "https://gh-proxy.org/https://github.com/lbt0118/studymate-dist/releases/download/v7.9.2/studymate-7.9.2.apk",
-    "https://ghproxy.net/https://github.com/lbt0118/studymate-dist/releases/download/v7.9.2/studymate-7.9.2.apk",
-    "https://github.com/lbt0118/studymate-dist/releases/download/v7.9.2/studymate-7.9.2.apk"
+    "https://tutor.zhijiujiu.cn/app/studymate-7.9.4.apk",
+    "https://gh-proxy.com/https://github.com/lbt0118/studymate-dist/releases/download/v7.9.4/studymate-7.9.4.apk",
+    "https://gh-proxy.org/https://github.com/lbt0118/studymate-dist/releases/download/v7.9.4/studymate-7.9.4.apk",
+    "https://ghproxy.net/https://github.com/lbt0118/studymate-dist/releases/download/v7.9.4/studymate-7.9.4.apk",
+    "https://github.com/lbt0118/studymate-dist/releases/download/v7.9.4/studymate-7.9.4.apk"
   ],
-  "size": 115825587,
-  "sha256": "f90f7e5756e11ed0dbe620d485d13ab9c8511d28fd5ab02ddd5b3a11a45c17cb",
-  "releaseNotes": "重构互动白板与数学绘图（支持拖点撤销重做、重置、自动取景和板书状态恢复），新增三维圆锥曲线、离线汉字笔顺描红、英语听力与多音色包（内置一套、按需下载）、中文讲解音色与数学符号朗读优化、阅读史料选句对照、陪写智能暂停及多孩子状态隔离。",
+  "size": 115891224,
+  "sha256": "62e47ac37c2f829964cd08c7fdb132ae08acf7fa61e34aa982d58175260aace0",
+  "releaseNotes": "新增 9 个全学科互动实验室（力学受力、光学、直流电路、化学配平与周期表、地球四季光照、历史时间轴、生物遗传、语文拼音拼读、小学数感），精简实验室顶部栏为标题与重置；白板支持自适应高度，完整展示画布内容与读数；圆锥曲线等数学图支持关键点、连线与多边形高亮；优化拼音拼读规则与提示、斜面受力平衡、电路标注排版与化学方程式自动匹配，并完善白板协同讲解体验。",
   "forceUpdate": false
 }
